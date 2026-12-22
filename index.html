@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>MyPS4HEN — Golden Edition</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#f5f0e5;font-family:Arial,sans-serif;line-height:1.6}
+:root{--gold:#d8ad45;--panel:#141414}
+header{position:sticky;top:0;z-index:10;background:#090909;border-bottom:1px solid #443517;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:900;color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#ddd;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:78vh;padding:90px 8%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse at center,#35270e,#111 50%,#080808 80%)}
+.tag{color:var(--gold);letter-spacing:5px;font-size:12px}
+h1{font-size:clamp(45px,9vw,85px);line-height:1.1;margin:20px 0}
+h1 span{color:var(--gold)}
+.hero p{max-width:620px;color:#bbb;font-size:17px}
+.btn{display:inline-block;margin-top:28px;padding:13px 26px;background:var(--gold);color:#080808;text-decoration:none;border-radius:5px;font-weight:bold}
+.btn:hover{background:#f1ce75}
+section{padding:75px 8%;scroll-margin-top:85px}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{color:var(--gold);font-size:32px}
+.heading p{color:#999}
+.about{max-width:850px;margin:auto;text-align:center;color:#bbb}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid #3b2e17;border-radius:10px;padding:25px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.symbol{font-size:30px;color:var(--gold)}
+.card h3{margin:12px 0;color:var(--gold)}
+.card p{color:#aaa;font-size:14px}
+.release{max-width:650px;margin:auto;text-align:center;background:linear-gradient(145deg,#261d0d,#111);border:1px solid #66501f;border-radius:12px;padding:35px}
+.release h3{font-size:27px;color:var(--gold)}
+footer{border-top:1px solid #443517;text-align:center;padding:30px;color:#888}
+footer strong{color:var(--gold)}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center;gap:13px}section{padding:55px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">✦ MyPS4HEN</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#features">Features</a>
+<a href="#release">Release</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="tag">THE GOLDEN EDITION</div>
+<h1>MYPS4<span>HEN</span></h1>
+<p>A community project inspired by the PlayStation homebrew scene. Discover the project, explore its features, and follow future updates.</p>
+<a class="btn" href="#about">Explore Project</a>
+</section>
+
+<section id="about">
+<div class="heading">
+<h2>About MyPS4HEN</h2>
+<p>A project built with passion.</p>
+</div>
+<div class="about">
+<p>MyPS4HEN is an independent fan-made project inspired by the look and feel of PlayStation homebrew tools. The Golden Edition brings a black and gold design, project information, and a place to follow development.</p>
+<p style="margin-top:15px">This is a project showcase website. It does not jailbreak consoles, install firmware, or launch GoldHEN.</p>
+</div>
+</section>
+
+<section id="features">
+<div class="heading">
+<h2>Project Features</h2>
+<p>Explore the ideas behind MyPS4HEN.</p>
+</div>
+<div class="cards">
+<div class="card"><div class="symbol">✦</div><h3>Golden UI</h3><p>A dark interface with gold accents inspired by the PlayStation homebrew aesthetic.</p></div>
+<div class="card"><div class="symbol">⚙</div><h3>Plugin Manager Demo</h3><p>A demonstration concept for organizing plugin entries.</p></div>
+<div class="card"><div class="symbol">◈</div><h3>Backup Manager Demo</h3><p>A concept for exporting and restoring local configuration data.</p></div>
+<div class="card"><div class="symbol">⌘</div><h3>System Information</h3><p>A simple place to display project and browser information.</p></div>
+<div class="card"><div class="symbol">◉</div><h3>Firmware Profiles</h3><p>Informational firmware profiles with compatibility details marked for verification.</p></div>
+<div class="card"><div class="symbol">◆</div><h3>Ongoing Development</h3><p>More ideas and improvements as the project develops.</p></div>
+</div>
+</section>
+
+<section id="release">
+<div class="heading">
+<h2>Project Release</h2>
+<p>MyPS4HEN Golden Edition</p>
+</div>
+<div class="release">
+<h3>MyPS4HEN v1.4</h3>
+<p style="color:#aaa;margin-top:10px">Golden Edition · Black &amp; Gold Interface</p>
+<p style="color:#999;margin-top:15px;font-size:14px">Release information and future updates will be shared here.</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>MyPS4HEN — Golden Edition</p>
+<p>Made by <strong>Viljuska</strong></p>
+<p style="font-size:12px;margin-top:8px">Independent fan-made project. Not affiliated with Sony Interactive Entertainment.</p>
+</footer>
+
+</body>
+</html>
